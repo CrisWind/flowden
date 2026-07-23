@@ -1,0 +1,22 @@
+# Existing project exclusion must stay
+src/lib/notion-config.ts
+
+# Build / test outputs
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.npm-cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local tool state
+.claude/
